@@ -43,3 +43,7 @@ Then open **ACP Manager** in the sidebar.
 - Quick add only covers registry agents distributed via `npx`/`uvx`; agents shipped only as a
   platform binary are listed but must be installed manually.
 - The registry fetch requires outbound network access from the daemon host.
+
+---
+
+Made by [Al-Hassan Abdel-Raouf](https://alhassan.raoufs.me/work/paseo-acp-manager). More Paseo plugins: [Paseo Themes](https://github.com/alhassanaraouf/paseo-themes) · [Paseo Remote Editor](https://github.com/alhassanaraouf/paseo-remote-editor) · [Paseo Command Code Provider](https://github.com/alhassanaraouf/paseo-commandcode-provider). If this one helps, a ⭐ helps others find it.
